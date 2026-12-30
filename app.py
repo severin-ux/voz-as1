@@ -11,7 +11,7 @@ def ping():
 @app.route("/hablar")
 def hablar():
     texto = request.args.get("texto", "Sistemas en linea.")
-    comunicar = edge_tts.Communicate(texto, VOZ, rate="+12%", pitch="-8Hz")
+    comunicar = edge_tts.Communicate(texto, VOZ, rate="+20%", pitch="-8Hz")
 
     audio_bytes = b""
     for chunk in comunicar.stream_sync():
